@@ -1,0 +1,8 @@
+# Preserve the original exported files exactly across platforms.
+/articles/** -text
+/articles_metadata_with_stats.csv -text
+
+# Keep document and image changes out of text diffs.
+*.pdf binary
+*.zip binary
+*.png binary

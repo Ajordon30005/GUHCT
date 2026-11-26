@@ -1,0 +1,15 @@
+Reference List for MPCC Collection (excluding internal MCL/LOQ-HCL sources)
+========================================================================
+
+Artin, E. (1925). Theorie der Zöpfe. *Abhandlungen aus dem Mathematischen Seminar der Universität Hamburg*, 4, 47–72.
+Markov, A. A. (1935). Über die freie Äquivalenz geschlossener Zöpfe. *Recueil Mathématique (Matematicheskii Sbornik)*, 1(43), 73–78.
+Jones, V. F. R. (1985). A polynomial invariant for knots via von Neumann algebras. *Bulletin of the American Mathematical Society*, 12(1), 103–111.
+Witten, E. (1989). Quantum field theory and the Jones polynomial. *Communications in Mathematical Physics*, 121(3), 351–399.
+Chern, S. S., & Simons, J. (1974). Characteristic forms and geometric invariants. *Annals of Mathematics*, 99(1), 48–69.
+Noether, E. (1918). Invariante Variationsprobleme. *Nachrichten von der Gesellschaft der Wissenschaften zu Göttingen, Mathematisch-Physikalische Klasse*, 1918, 235–257.
+Lyapunov, A. M. (1892). The general problem of the stability of motion (In Russian). *Ph.D. Thesis*, University of Kharkov. (English translation: International Journal of Control, 55(3), 1992, 531–773).
+Shannon, C. E. (1948). A mathematical theory of communication. *Bell System Technical Journal*, 27(3), 379–423.
+Born, M. (1926). Quantenmechanik der Stoßvorgänge. *Zeitschrift für Physik*, 37(12), 863–867.
+Faddeev, L. D., & Jackiw, R. (1988). Hamiltonian reduction of unconstrained and constrained systems. *Physical Review Letters*, 60(17), 1692–1694.
+Peskin, M. E., & Schroeder, D. V. (1995). *An Introduction to Quantum Field Theory*. Westview Press.
+Nielsen, M. A., & Chuang, I. L. (2000). *Quantum Computation and Quantum Information*. Cambridge University Press.
