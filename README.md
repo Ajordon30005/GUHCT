@@ -42,4 +42,4 @@ For the broadest orientation, read the [THRFM overview](articles/27922194/THRFM.
 
 ## Attribution and licensing
 
-The original metadata lists **CC BY 4.0** for each article record. Consult the individual documents and included license or attribution notices as applicable; third-party material may carry separate rights, and this README does not introduce a new blanket license. For citations, use the original record information and DOI recorded in the [catalog](CATALOG.md) or [metadata CSV](articles_metadata_with_stats.csv), distinguishing the original Figshare record from this repository migration.
+If a work states its own licensing terms, those terms apply. Otherwise, Anthony Jordon’s work is free to use for any purpose, including commercial use, provided you cite the work and credit Anthony Jordon. See [Licensing and attribution](LICENSE.md) for the complete statement.
